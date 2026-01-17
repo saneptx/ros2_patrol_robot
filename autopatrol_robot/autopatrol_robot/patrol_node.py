@@ -1,4 +1,3 @@
-from numpy import integer
 import rclpy
 from geometry_msgs.msg import PoseStamped,Pose
 from nav2_simple_commander.robot_navigator import BasicNavigator,TaskResult
@@ -101,7 +100,7 @@ class PatrolNode(BasicNavigator):
 
     def get_current_pose(self):
         '''
-        获取机器人当前的位置 
+        获取机器人当前的位置
         '''
         while rclpy.ok():
             try:
